@@ -1,0 +1,13 @@
+[project]
+name = "terrafy"
+version = "0.1.0"
+description = "CLI to crete production ready HCL configuration with human language"
+requires-python = ">=3.9"
+readme= "README.md"
+dependencies = ["typer", "rich", "google-genai"]
+
+[project.scripts]
+terrafy = "terrafy.entrypoint:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
